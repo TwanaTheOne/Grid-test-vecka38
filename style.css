@@ -1,0 +1,52 @@
+
+
+/* General Styles */
+.container  {                     /* två kolumn en få 100px  andra 300px i bredden */ 
+ display: grid ;
+    grid-template-columns: 100px  300px   ;
+     
+    padding: 20px;
+ border: 5px solid black;
+grid-template-rows: 200px  400px;          /* två rows en få 200px  andra 400px   hög */
+    background-color: #ecf0f1 ;
+}       
+
+.container2 {                 /*  det är 3 kolummer som tar upp lika mycket plats */
+
+ display: grid ;
+    grid-template-columns: repeat(3 ,  1fr)   ;
+ border: 5px solid red;
+ 
+}
+
+.container3 {                       /* container3 alla står i rad  kan inte bli mindre än 150px */
+display: grid ;
+    grid-template-columns: repeat(auto-fit) , minmax(150px) ;
+ border: 5px solid red;
+ 
+
+}
+
+
+.container4 {                       /* container3 alla står i rad  kan inte bli mindre än 150px */
+display: grid ;
+    grid-template-rows: 500px 400px 300px 200px 100px;
+ border: 5px solid red;
+ 
+
+}
+
+.Item2  {
+    border: 5px;
+    padding: 20px;
+}
+.Item {
+ border: 2px solid black ;
+    padding: 20px;
+   
+   
+}
+.Item3  {
+    border: 5px;
+    padding: 20px;
+}
